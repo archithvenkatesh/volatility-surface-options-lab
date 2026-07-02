@@ -1,0 +1,6 @@
+metric,value
+black_scholes_price,9.8263
+binomial_price,9.8211
+monte_carlo_price,9.8274
+implied_volatility,0.2000
+portfolio_value,7.5000
